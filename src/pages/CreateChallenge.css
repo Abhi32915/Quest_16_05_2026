@@ -1,0 +1,145 @@
+.create-page {
+  min-height: 100vh;
+  overflow-y: auto;
+  padding: 20px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+}
+
+/* HEADING */
+.heading {
+  font-size: 38px;
+  margin-bottom: 6px;
+}
+
+.small {
+  font-size: 12px;
+  color: #facc15;
+  letter-spacing: 1px;
+}
+
+.highlight {
+  color: #f59e0b;
+}
+
+.subtitle {
+  color: #94a3b8;
+  margin-bottom: 24px;
+}
+
+/* FORM CARD */
+.form {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 22px;
+  border-radius: 18px;
+  backdrop-filter: blur(8px);
+}
+
+/* LABEL */
+label {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* INPUTS */
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(0,0,0,0.25);
+
+  color: white;
+  font-size: 14px;
+}
+
+/* PLACEHOLDER */
+input::placeholder,
+textarea::placeholder {
+  color: rgba(255,255,255,0.5);
+}
+
+/* LOCATION */
+.location-row {
+  display: flex;
+  gap: 10px;
+}
+
+.location-row button {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #f59e0b;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* DIFFICULTY */
+.difficulty {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.difficulty button {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.08);
+  color: #cbd5f5;
+  cursor: pointer;
+}
+
+.difficulty .active {
+  background: #f59e0b;
+  color: black;
+  border: none;
+}
+
+/* IMAGE GRID */
+.preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.preview-grid img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* TEXTAREA */
+textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+/* BUTTON */
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+
+  background: linear-gradient(135deg, #f97316, #fb923c);
+  color: white;
+
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}

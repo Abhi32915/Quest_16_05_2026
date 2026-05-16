@@ -1,0 +1,344 @@
+/* ================= PAGE ================= */
+.explore-page {
+  padding: 16px;
+  background: #f8fafc;
+  min-height: 100vh;
+  overflow-y: auto;
+}
+
+/* REMOVE ANY GLOBAL BLUR SIDE EFFECT */
+.explore-page * {
+  filter: none !important;
+  backdrop-filter: none !important;
+}
+
+/* ================= HEADER ================= */
+.header {
+  display: block;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.explore-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.explore-title {
+  margin: 0;
+  font-size: 26px;
+}
+
+.explore-quote {
+  margin: 8px 0 12px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #111;
+  font-style: italic;
+  max-width: 90%;
+}
+
+/* ================= SEARCH ================= */
+.search {
+  width: 100%;
+  padding: 14px;
+  border-radius: 20px;
+  border: 1.5px solid #d1d5db;
+
+  background: #ffffff;
+  color: #111;
+  font-size: 14px;
+
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.search:focus {
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 3px rgba(14,165,233,0.15);
+}
+
+.search::placeholder {
+  color: rgba(0, 0, 0, 0.45);
+  opacity: 1;
+}
+
+/* ================= CATEGORIES ================= */
+.categories {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding-bottom: 10px;
+}
+
+.chip {
+  padding: 8px 14px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.chip.active {
+  background: #0ea5e9;
+  color: white;
+}
+
+/* ================= PLACES ================= */
+.places {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.place-card {
+  position: relative;
+  width: 100%;
+  height: 260px;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.place-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ================= CARD OVERLAY ================= */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 16px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  color: white;
+}
+
+.overlay h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.overlay p {
+  margin-top: 4px;
+  font-size: 13px;
+  color: #ddd;
+}
+
+.explore-btn {
+  background: white;
+  color: black;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* ================= BUTTON ================= */
+.bottom-section {
+  margin-top: 30px;
+  margin-bottom: 40px;
+}
+
+.cant-find-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 25px;
+  border: none;
+  background: #0ea5e9;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* ================= MODAL ================= */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.6);
+  z-index: 9999;
+}
+
+.modal-content {
+  width: 90%;
+  max-width: 450px;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+}
+
+/* IMAGE */
+.modal-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* CLOSE */
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(0,0,0,0.6);
+  border: none;
+  color: white;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  cursor: pointer;
+}
+
+/* INFO */
+.modal-info {
+  padding: 18px;
+}
+
+.modal-info h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  color: #111;
+}
+
+.location {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.desc {
+  font-size: 13px;
+  color: #374151;
+  margin-top: 6px;
+  line-height: 1.5;
+}
+
+/* TAGS */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.tags span {
+  background: #e5e7eb;
+  color: #111;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* ================= FORM FIX (MAIN ISSUE) ================= */
+.suggestion-form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.suggestion-form-fields input,
+.suggestion-form-fields textarea {
+  width: 100%;
+  padding: 14px;
+
+  background: #ffffff;
+  border: 1.5px solid #d1d5db;
+
+  border-radius: 14px;
+  color: #111;
+  font-size: 14px;
+
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+/* FOCUS */
+.suggestion-form-fields input:focus,
+.suggestion-form-fields textarea:focus {
+  border-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(14,165,233,0.15);
+}
+
+/* PLACEHOLDER */
+.suggestion-form-fields input::placeholder,
+.suggestion-form-fields textarea::placeholder {
+  color: #ffffff;
+}
+
+/* TEXTAREA */
+.suggestion-form-fields textarea {
+  min-height: 110px;
+  resize: none;
+  color:#000000;
+}
+
+.pace{
+  background: #ffffff;
+  color:#000000;
+  border: 1.5px solid #d1d5db;
+}
+
+.pace::placeholder{
+  color: #000000;
+}
+
+/* SUBMIT BUTTON */
+.suggestion-submit {
+  width: 70%;
+  margin-left: 17%;
+  padding: 14px;
+  border-radius: 20px;
+  border: none;
+  background: #0ea5e9;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.suggestion-submit:hover {
+  background: #0284c7;
+}
+
+
+
+
+
+
+.image-dots {
+  position: absolute;
+  bottom: 15px; /* above the overlay text */
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+  z-index: 3;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  transition: background 0.2s;
+}
+
+.dot.active {
+  background: white;
+}

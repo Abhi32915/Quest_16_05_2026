@@ -1,0 +1,42 @@
+.bottom-nav {
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 92%;
+  max-width: 500px;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  padding: 10px 0;
+
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(20px);
+
+  border-radius: 20px;
+  z-index: 1000;
+}
+
+/* Buttons */
+.bottom-nav button {
+  background: none;
+  border: none;
+  color: #aaa;
+  font-size: 22px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Active state */
+.bottom-nav button.active {
+  color: #fff;
+  transform: scale(1.2);
+}
+
+/* Tap effect */
+.bottom-nav button:active {
+  transform: scale(0.9);
+}
